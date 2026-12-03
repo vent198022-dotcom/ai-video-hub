@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T02:06:14+00:00",
- "count": 3912,
+ "generated_at": "2026-12-03T02:08:03+00:00",
+ "count": 3911,
  "videos": [
   {
    "video_id": "0hsKMX-gQlQ",
@@ -44813,38 +44813,6 @@
    "url": null,
    "content_type": "video",
    "difficulty": "進階",
-   "region": "國內",
-   "license": null,
-   "security_score": null,
-   "safety": null
-  },
-  {
-   "video_id": "pnnL2zpyE6I",
-   "title": "ChatGPT 的 dots 會動你的帳號，做錯事誰賠？",
-   "channel": "圖解科技圈",
-   "duration_seconds": 726,
-   "published_at": "2026-10-08T06:40:53Z",
-   "thumbnail_url": "https://i.ytimg.com/vi/pnnL2zpyE6I/mqdefault.jpg",
-   "view_count": 0,
-   "category": "入門觀念",
-   "summary": "本影片解析 OpenAI dots 常駐助理的運作機制與定價方案，剖析其透過外掛自動操作帳號的潛在風險、出錯時的權責歸屬，以及使用者應如何控制 AI 操作權限。",
-   "tags": [
-    "OpenAI dots",
-    "AI Agent",
-    "資訊安全",
-    "AI法律責任"
-   ],
-   "search_terms": [
-    "OpenAI dots",
-    "dots助理",
-    "AI訂票風險",
-    "AI代理人權責",
-    "GPT-6 Astra",
-    "AI操作帳號"
-   ],
-   "url": null,
-   "content_type": "video",
-   "difficulty": "入門",
    "region": "國內",
    "license": null,
    "security_score": null,
