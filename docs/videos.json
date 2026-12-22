@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T02:10:39+00:00",
- "count": 4475,
+ "generated_at": "2026-12-22T02:07:58+00:00",
+ "count": 4472,
  "videos": [
   {
    "video_id": "art_396af8c2e988",
@@ -2588,38 +2588,6 @@
    "url": null,
    "content_type": "video",
    "difficulty": "入門",
-   "region": "國內",
-   "license": null,
-   "security_score": null,
-   "safety": null
-  },
-  {
-   "video_id": "fFgmqI1DFNM",
-   "title": "OpenAI / Claude AI  AI + 不動產MCP實戰教學 開發商機建地 I 買地蓋房攻略",
-   "channel": "小薇愛買房Jill Loves Houses",
-   "duration_seconds": 9045,
-   "published_at": "2026-12-16T19:35:51Z",
-   "thumbnail_url": "https://i.ytimg.com/vi/fFgmqI1DFNM/mqdefault.jpg",
-   "view_count": 1049,
-   "category": "自動化工作流",
-   "summary": "本影片教學如何結合 OpenAI、Claude 與 MyGoBigData 地籍大數據 MCP。示範透過 MCP 連接數據庫，讓 AI 代理自動分析地籍資料並搜尋潛在商機土地，實現不動產數據分析自動化。",
-   "tags": [
-    "MCP",
-    "不動產AI",
-    "Claude",
-    "數據分析"
-   ],
-   "search_terms": [
-    "不動產MCP",
-    "MyGoBigData",
-    "AI買地分析",
-    "Claude地籍分析",
-    "OpenAI MCP實戰",
-    "土地開發AI"
-   ],
-   "url": null,
-   "content_type": "video",
-   "difficulty": "進階",
    "region": "國內",
    "license": null,
    "security_score": null,
@@ -24553,39 +24521,6 @@
    "content_type": "video",
    "difficulty": "入門",
    "region": "國外",
-   "license": null,
-   "security_score": null,
-   "safety": null
-  },
-  {
-   "video_id": "XHzp5m4PD7o",
-   "title": "Grok Bot / Open Ai + MyGoBigData AI + BigData 實戰教學開發社子島商機土地",
-   "channel": "小薇愛買房Jill Loves Houses",
-   "duration_seconds": 9066,
-   "published_at": "2026-11-26T02:50:36Z",
-   "thumbnail_url": "https://i.ytimg.com/vi/XHzp5m4PD7o/mqdefault.jpg",
-   "view_count": 818,
-   "category": "辦公應用",
-   "summary": "這支影片為結合 Grok Bot、OpenAI 與地籍大數據的房地產實戰教學。影片以台北市社子島為範例，示範如何利用 AI 精準篩選幾千筆土地資料，協助投資人快速找到潛在商機土地與開發地主。",
-   "tags": [
-    "Grok Bot",
-    "OpenAI",
-    "房地產 AI",
-    "大數據分析"
-   ],
-   "search_terms": [
-    "Grok Bot",
-    "MyGoBigData",
-    "房地產 AI",
-    "地籍大數據",
-    "AI 找土地",
-    "社子島開發",
-    "AI 商業應用"
-   ],
-   "url": null,
-   "content_type": "video",
-   "difficulty": "進階",
-   "region": "國內",
    "license": null,
    "security_score": null,
    "safety": null
@@ -71193,38 +71128,6 @@
    "content_type": "video",
    "difficulty": "入門",
    "region": "國內",
-   "license": null,
-   "security_score": null,
-   "safety": null
-  },
-  {
-   "video_id": "KvY_Q5FMUic",
-   "title": "AI让普通员工第一次拥有“助理”，很多人却把它当搜索框：真正的效率差距，就是这么拉开的",
-   "channel": "AI小白課堂",
-   "duration_seconds": 316,
-   "published_at": "2026-09-25T01:00:29Z",
-   "thumbnail_url": "https://i.ytimg.com/vi/KvY_Q5FMUic/mqdefault.jpg",
-   "view_count": 0,
-   "category": "入門觀念",
-   "summary": "本影片探討在 AI 時代如何從「搜尋框思考」轉變為「AI 助理思維」。介紹如何重新定義工作流程，發揮生成式 AI 作為個人助理的潛能，從而拉開職場效率差距。",
-   "tags": [
-    "AI觀念",
-    "工作效率",
-    "AI助理",
-    "職場應用"
-   ],
-   "search_terms": [
-    "AI助理思維",
-    "AI工作流",
-    "職場AI效率",
-    "AI使用技巧",
-    "生成式AI入門",
-    "AI搜尋框差異"
-   ],
-   "url": null,
-   "content_type": "video",
-   "difficulty": "入門",
-   "region": "國外",
    "license": null,
    "security_score": null,
    "safety": null
