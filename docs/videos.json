@@ -1,7 +1,74 @@
 {
- "generated_at": "2027-01-01T13:11:25+00:00",
- "count": 4682,
+ "generated_at": "2027-01-02T11:42:49+00:00",
+ "count": 4727,
  "videos": [
+  {
+   "video_id": "LWKSupnUOCI",
+   "title": "我用 ChatGPT 的 Astra 6.3 分析 5 場羽球賽，能幫教練看出什麼？",
+   "channel": "三師爸Sense Bar",
+   "duration_seconds": 466,
+   "published_at": "2027-01-02T04:00:33Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/LWKSupnUOCI/mqdefault.jpg",
+   "view_count": 473,
+   "category": "工具教學",
+   "summary": "本影片介紹如何運用 ChatGPT 的 Astra 6.3 模型分析羽球單打比賽。結合雙鏡頭攝影與 AI 球路追蹤工具，整理羽球軌跡、跑位與戰術選擇，示範如何協助教練與球員回看並檢討關鍵動作細節。",
+   "tags": [
+    "ChatGPT",
+    "Astra",
+    "運動分析",
+    "AI應用"
+   ],
+   "search_terms": [
+    "ChatGPT",
+    "Astra 6.3",
+    "羽球分析",
+    "運動統計",
+    "AI分析",
+    "影片分析",
+    "球路追蹤"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "-1E6xoS0YFE",
+   "title": "免費 AI 零基礎教學！一句話做出電影級 3D 太陽系，哪顆土星是真的？（免寫程式直接玩）",
+   "channel": "糯米 AI",
+   "duration_seconds": 577,
+   "published_at": "2027-01-01T15:18:15Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/-1E6xoS0YFE/mqdefault.jpg",
+   "view_count": 21,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片為零基礎 AI 繪圖與 3D 製作教學，示範如何運用 AI 搭配 Three.js 與 Blender 免寫程式製作可離線遊玩的星際攝影遊戲。內容帶領觀眾從基礎陰影設定開始實作，一步步調整遊戲參數並完成 3D 太陽系場景。",
+   "tags": [
+    "AI 3D",
+    "Three.js",
+    "Blender",
+    "零基礎"
+   ],
+   "search_terms": [
+    "3D建模",
+    "AI繪圖",
+    "Three.js",
+    "Blender",
+    "遊戲製作",
+    "免寫程式",
+    "太陽系",
+    "星際攝影"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
   {
    "video_id": "XgYtFM-Pegs",
    "title": "口型神同步，徹底告別角色漂移！HappyWan一鍵拍古裝短劇+萌寵對話，Edimakor零基礎教學",
@@ -100,6 +167,38 @@
    "safety": null
   },
   {
+   "video_id": "iIwcHtnNcv4",
+   "title": "ChatGPT 6.3 Astra 實戰進階教程！手把手帶你做出三大實例",
+   "channel": "令狐AI複利實驗室",
+   "duration_seconds": 605,
+   "published_at": "2027-01-01T10:00:00Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/iIwcHtnNcv4/mqdefault.jpg",
+   "view_count": 394,
+   "category": "工具教學",
+   "summary": "本影片手把手帶領觀眾使用 ChatGPT 6.3 Astra 實作三大範例：照片轉可互動 3D 房屋模型、揮桿動作分析教學影片，以及兩張產品照生成 3D 有聲廣告。",
+   "tags": [
+    "ChatGPT 6.3",
+    "Astra",
+    "3D模型",
+    "工具教學"
+   ],
+   "search_terms": [
+    "ChatGPT 6.3",
+    "Astra",
+    "3D建模",
+    "照片轉3D",
+    "AI廣告製作",
+    "動作分析"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "XQZxRO3woKM",
    "title": "麥肯錫風格 AI 簡報太強了！一鍵生成互動式 HTML 簡報＋PPT，還能把NotebookLM (Gemini Notebook) 當引擎 | 數據即時試算，160種搭配",
    "channel": "Jelena 耶萊娜 AIGC",
@@ -122,6 +221,39 @@
     "互動式HTML簡報",
     "PPT自動生成",
     "數據圖表試算"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "suRhhhQ8Xog",
+   "title": "GitHub 近 9 萬星的三大動畫神器，全部免費！完整部署教學",
+   "channel": "令狐AI複利實驗室",
+   "duration_seconds": 742,
+   "published_at": "2027-01-01T07:00:10Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/suRhhhQ8Xog/mqdefault.jpg",
+   "view_count": 10272,
+   "category": "開源工具",
+   "summary": "本影片教學部署與使用 GitHub 熱門開源 AI 動畫工具。創作者無需繪畫、剪輯或露臉，透過簡單中文指令與畫風設定，即可快速生成具備多元風格的動畫影片。",
+   "tags": [
+    "GitHub",
+    "AI動畫",
+    "開源工具",
+    "部署教學"
+   ],
+   "search_terms": [
+    "GitHub",
+    "開源動畫",
+    "AI影片生成",
+    "Lemo-Opuscar",
+    "免露臉",
+    "免費AI工具",
+    "動畫製作"
    ],
    "url": null,
    "content_type": "video",
@@ -256,6 +388,38 @@
    "url": null,
    "content_type": "video",
    "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "b2lcoPCLaPk",
+   "title": "懶人做 YouTube｜貼上故事，加一句指令，AI 就能做出整支動畫？（附上AI 動畫skill）",
+   "channel": "Ken Liang👆. Click",
+   "duration_seconds": 834,
+   "published_at": "2026-12-31T15:45:10Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/b2lcoPCLaPk/mqdefault.jpg",
+   "view_count": 18,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片示範運用 AI 動畫 Skill 結合 Antigravity 與 ElevenLabs 工具，只需貼上故事文本並輸入指令，就能自動生成 YouTube 動畫影片，適合省時創作者。",
+   "tags": [
+    "AI動畫",
+    "YouTube創作",
+    "ElevenLabs",
+    "Antigravity"
+   ],
+   "search_terms": [
+    "AI動畫",
+    "YouTube製作",
+    "自動做影片",
+    "ElevenLabs",
+    "故事生成影片",
+    "懶人做影片"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
    "region": "國內",
    "license": null,
    "security_score": null,
@@ -716,6 +880,39 @@
    "safety": null
   },
   {
+   "video_id": "eCJQkiQgfwE",
+   "title": "第 4 章｜快手拍片：用 AI 整短片同小動畫（Google Flow）",
+   "channel": "cipherkok",
+   "duration_seconds": 241,
+   "published_at": "2026-12-31T06:00:09Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/eCJQkiQgfwE/mqdefault.jpg",
+   "view_count": 0,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片介紹 Google Flow 網頁版短片與動畫製作。詳細示範房間設定、模型選擇（Nano Banana 3 與 Veo 3.1）、防燒點數技巧與 FFmpeg 自檢流程。",
+   "tags": [
+    "Google Flow",
+    "AI短片",
+    "Veo",
+    "FFmpeg"
+   ],
+   "search_terms": [
+    "Google Flow",
+    "AI生成影片",
+    "Veo",
+    "Nano Banana",
+    "廣東話AI教學",
+    "短片製作",
+    "FFmpeg"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "90dAdG9j70s",
    "title": "【ai agent】豆包工作教程：28張發票一鍵變看板 年底報銷還在一張張對發票？把拍好的票據照片和郵箱裡的發票PDF一起丟進豆包工作的財務行政工作臺，明年預算一眼有數！身邊有小老闆、財務或",
    "channel": "David Gilbert的工作室",
@@ -814,6 +1011,39 @@
    "safety": null
   },
   {
+   "video_id": "o6QFnm0kY3M",
+   "title": "AI 寫程式做影片怎麼選?5 大工具速度與踩坑實測|Claude、Codex、Gemini 適用,不用額外付費",
+   "channel": "熱血吧 衝浪阿北",
+   "duration_seconds": 818,
+   "published_at": "2026-12-30T21:30:29Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/o6QFnm0kY3M/mqdefault.jpg",
+   "view_count": 226,
+   "category": "程式開發",
+   "summary": "本影片實測評比五種透過 AI（如 Claude、Codex）編寫程式製作影片的方法，包含 Remotion 與 Three.js 等工具，並提供程式碼指令與環境安裝步驟教學。",
+   "tags": [
+    "AI寫程式",
+    "Remotion",
+    "Three.js",
+    "Claude"
+   ],
+   "search_terms": [
+    "AI做影片",
+    "Claude Code",
+    "Remotion",
+    "Three.js",
+    "Codex",
+    "程式生成影片",
+    "AI繪圖動畫"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "aCumI4muBbo",
    "title": "讓 AI 每天自動發文，又不會重複：排程＋去重完整教學",
    "channel": "豪吃又豪玩",
@@ -841,6 +1071,38 @@
    "url": null,
    "content_type": "video",
    "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "HxtXSLKW7mk",
+   "title": "最近爆火的這種科普動畫，2D、3D 都有，評論區問得最多的就是「這個小人是怎麼動起來的」「這種視頻要怎麼做」。我把整條流程拆成三步：",
+   "channel": "刺蝟星球",
+   "duration_seconds": 136,
+   "published_at": "2026-12-30T11:00:42Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/HxtXSLKW7mk/mqdefault.jpg",
+   "view_count": 91,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片拆解爆款科普動畫的 AI 製作流程，包含選定 2D 或 3D 畫風、運用 Codex 科普腳本 Skill 生成口播稿，並展示無需寫提示詞即可完成影片的實作步驟。",
+   "tags": [
+    "科普動畫",
+    "AI動畫",
+    "Codex",
+    "影片腳本"
+   ],
+   "search_terms": [
+    "科普動畫",
+    "AI短片製作",
+    "火柴人動畫",
+    "Codex腳本",
+    "影片生成",
+    "爆款短影音"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
    "region": "國內",
    "license": null,
    "security_score": null,
@@ -1043,6 +1305,71 @@
    "safety": null
   },
   {
+   "video_id": "IImAivJDaE0",
+   "title": "零基礎也能做跨界動畫！Meta Muse Video 2 實戰教學：三視圖設定表、分鏡與避坑指南",
+   "channel": "Cat AI-研究坊-",
+   "duration_seconds": 539,
+   "published_at": "2026-12-29T15:52:28Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/IImAivJDaE0/mqdefault.jpg",
+   "view_count": 29,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片教學使用 Meta Muse Image 2 與 Muse Video 2 製作原創動畫。涵蓋避開版權雷的融合公式、製作三視圖角色設定表防跑臉，以及提示詞優化範本實作。",
+   "tags": [
+    "Meta Muse",
+    "Muse Video 2",
+    "AI動畫",
+    "角色設定表"
+   ],
+   "search_terms": [
+    "Meta Muse",
+    "Muse Video 2",
+    "三視圖",
+    "AI生成動畫",
+    "版權規避",
+    "動漫合成",
+    "提示詞範本"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "TuZIsp9lUV8",
+   "title": "爆紅3D挖地動畫竟然能免費做？Gemini＋AI Studio 零成本實測，踩坑全公開！",
+   "channel": "AI 每日熱點",
+   "duration_seconds": 497,
+   "published_at": "2026-12-29T13:30:28Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/TuZIsp9lUV8/mqdefault.jpg",
+   "view_count": 94,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片示範利用免費 Gemini 與 Google AI Studio 製作 3D 挖地短影片。內容包含導入技能檔、修改腳本、AI Studio 免費後製配音與踩坑解法說明。",
+   "tags": [
+    "Gemini",
+    "AI Studio",
+    "3D動畫",
+    "免費AI工具"
+   ],
+   "search_terms": [
+    "3D挖地動畫",
+    "Gemini教學",
+    "Google AI Studio",
+    "免費AI做影片",
+    "自動配音",
+    "短影音製作"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "Ar5Uk51xek4",
    "title": "Kling 4.5到底哪裡強？一次生成45秒影片。做動畫只要這幾步！搭配Astra 6.3提升動畫流暢度，新手也能做出專業質感｜AI anime",
    "channel": "大有牧森 Austin Chou",
@@ -1108,6 +1435,167 @@
    "safety": null
   },
   {
+   "video_id": "dMS_Q8wchbo",
+   "title": "AI影片爆款密碼3個進階玩法 | AI 影片創作 手把手教學 | AI 影片創作全攻略 | AI導演 | AI劇本",
+   "channel": "Joy ",
+   "duration_seconds": 789,
+   "published_at": "2026-12-29T12:07:54Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/dMS_Q8wchbo/mqdefault.jpg",
+   "view_count": 2401,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片分享 AI 影片創作的進階玩法，教學如何運用 Fetra 工具進行 AI 導演分鏡與劇本生成，協助創作者掌握熱門短影片的製作技巧與萬能提示詞應用。",
+   "tags": [
+    "Fetra",
+    "AI影片創作",
+    "AI導演",
+    "劇本生成"
+   ],
+   "search_terms": [
+    "Fetra AI",
+    "AI影片教學",
+    "AI劇本",
+    "AI導演",
+    "爆款影片",
+    "提示詞合集"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "Z8fQ20bQVU8",
+   "title": "【3D打印教學】打印失敗處理！減面器局部減面＋TinkerCAD幫蜥蜴戴帽｜Bustyle 香港",
+   "channel": "Bustyle",
+   "duration_seconds": 750,
+   "published_at": "2026-12-29T11:30:15Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/Z8fQ20bQVU8/mqdefault.jpg",
+   "view_count": 497,
+   "category": "工具教學",
+   "summary": "本影片教學處理 3D 列印失敗的模型。示範使用線上減面器進行局部精細減面，並結合 AI 工具 WeSculpt 將圖片轉為 3D 配件，再以 TinkerCAD 進行模型修復。",
+   "tags": [
+    "3D列印",
+    "WeSculpt",
+    "TinkerCAD",
+    "模型減面器"
+   ],
+   "search_terms": [
+    "3D列印教學",
+    "WeSculpt",
+    "圖轉3D",
+    "TinkerCAD",
+    "模型減面",
+    "修復3D模型"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "US3iZyEdAv4",
+   "title": "0 元生成 4 分鐘 AI 動畫！ChatGPT 一站式製作全攻略",
+   "channel": "Beezi AI note",
+   "duration_seconds": 684,
+   "published_at": "2026-12-29T11:15:23Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/US3iZyEdAv4/mqdefault.jpg",
+   "view_count": 484,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片教學如何使用 ChatGPT 搭配 Higgsfield MCP 外掛製作動畫。從故事發想、角色與九宮格分鏡設計到影片生成，全程於 ChatGPT 對話框內零成本完成。",
+   "tags": [
+    "ChatGPT",
+    "Higgsfield MCP",
+    "AI動畫",
+    "分鏡設計"
+   ],
+   "search_terms": [
+    "ChatGPT做動畫",
+    "Higgsfield",
+    "MCP外掛",
+    "零成本AI影片",
+    "故事分鏡",
+    "動畫全攻略"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "c8eeyiKd-vA",
+   "title": "Three.js 教學｜不會寫程式，也能叫 AI 蓋一條 3D 夜市（1 小時合輯）",
+   "channel": "JayLinXR",
+   "duration_seconds": 3749,
+   "published_at": "2026-12-29T10:00:20Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/c8eeyiKd-vA/mqdefault.jpg",
+   "view_count": 344,
+   "category": "程式開發",
+   "summary": "本影片為 Three.js 程式教學合輯，示範如何下提示詞讓 AI（ChatGPT、Claude）撰寫 3D 場景代碼。包含相機光線設定、重力碰撞效果及圖片轉 3D 的實作技巧。",
+   "tags": [
+    "Three.js",
+    "AI寫程式",
+    "ChatGPT",
+    "Claude"
+   ],
+   "search_terms": [
+    "Three.js教學",
+    "AI寫程式",
+    "3D網頁製作",
+    "ChatGPT 3D",
+    "Claude提示詞",
+    "WebGL"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "92qMFK8v58w",
+   "title": "OpenAI Dots 完整中文教程：1 个 Agent＋1 张表格，搭 24 小时运转的 AI 公司（附 7 段提示词）",
+   "channel": "子墨说AI",
+   "duration_seconds": 590,
+   "published_at": "2026-12-29T03:00:06Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/92qMFK8v58w/mqdefault.jpg",
+   "view_count": 321,
+   "category": "自動化工作流",
+   "summary": "本影片教學使用 OpenAI Dot 搭配 Google 表格，免程式碼打造 24 小時運轉的 AI 公司。內容包含自動尋找客戶、生成腳本與開發信，並提供 7 段實用提示詞與模板。",
+   "tags": [
+    "OpenAI Dots",
+    "AI Agent",
+    "自動化工作流",
+    "無程式碼"
+   ],
+   "search_terms": [
+    "OpenAI Dots",
+    "AI Agent",
+    "Google Sheets",
+    "自動化工作流",
+    "AI公司",
+    "提示詞",
+    "無程式碼"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "art_570bb393ef90",
    "title": "只有JPG也能改海報！實測Nano Banana 3，換日期、改文字、擷取插圖都不用重做",
    "channel": "數位時代 Businessnext",
@@ -1133,6 +1621,101 @@
    ],
    "url": "https://www.bnext.com.tw/article/93687/nano-banana-3-gemini-image-editing-tutorial",
    "content_type": "article",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "sVS93MXKnpQ",
+   "title": "冰棒棍做的橋，放一大瓶水會斷在哪？先請 Claude 壓壓看，補對 4 支差很多｜Claude 3D 教學1--煉氣篇 第10層",
+   "channel": "EmilyDuet",
+   "duration_seconds": 136,
+   "published_at": "2026-12-28T14:21:23Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/sVS93MXKnpQ/mqdefault.jpg",
+   "view_count": 5,
+   "category": "工具教學",
+   "summary": "本影片介紹 Claude 3D Builds 功能實作。以冰棒棍橋樑承重為例，教學如何撰寫提示詞讓 Claude 進行 3D 模擬與受力分析，並精確找出補強結構的位置。",
+   "tags": [
+    "Claude",
+    "Claude 3D Builds",
+    "3D模擬",
+    "工具教學"
+   ],
+   "search_terms": [
+    "Claude 3D",
+    "Claude 3D Builds",
+    "3D模擬",
+    "物理模擬",
+    "提示詞教學",
+    "AI建模"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "GzWNJxdNtDI",
+   "title": "AI 說的接法，能信嗎？翻開原廠資料一條一條對，三樣亮紅燈｜Claude 3D 教學1--煉氣篇 第9層",
+   "channel": "EmilyDuet",
+   "duration_seconds": 165,
+   "published_at": "2026-12-28T14:18:21Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/GzWNJxdNtDI/mqdefault.jpg",
+   "view_count": 25,
+   "category": "工具教學",
+   "summary": "本影片示範使用 Claude 3D Builds 進行硬體接線與規格驗證。教導使用者如何透過 3D 可視化呈現並比對原廠技術資料，及時抓出 AI 產出解答中的錯誤與風險。",
+   "tags": [
+    "Claude",
+    "Claude 3D Builds",
+    "硬體驗證",
+    "工具教學"
+   ],
+   "search_terms": [
+    "Claude 3D",
+    "Claude 3D Builds",
+    "接線圖驗證",
+    "AI除錯",
+    "原廠規格對比"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "YW8w7aJ-Sg4",
+   "title": "沒有 3D 列印機也能做！6 片紙板，Claude 一步一步教你組｜Claude 3D 教學1--煉氣篇 第5層",
+   "channel": "EmilyDuet",
+   "duration_seconds": 206,
+   "published_at": "2026-12-28T14:09:18Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/YW8w7aJ-Sg4/mqdefault.jpg",
+   "view_count": 52,
+   "category": "工具教學",
+   "summary": "本影片介紹運用 Claude 3D Builds 輔助手工紙板模型製作。示範如何向 Claude 下達指令，一步步生成紙板切片與組裝引導，適合無 3D 列印設備的新手嘗試。",
+   "tags": [
+    "Claude",
+    "Claude 3D Builds",
+    "紙板模型",
+    "工具教學"
+   ],
+   "search_terms": [
+    "Claude 3D",
+    "Claude 3D Builds",
+    "紙板手作",
+    "免3D列印",
+    "手作模型",
+    "AI引導教學"
+   ],
+   "url": null,
+   "content_type": "video",
    "difficulty": "入門",
    "region": "國內",
    "license": null,
@@ -1167,6 +1750,134 @@
    "url": null,
    "content_type": "video",
    "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "wBXffDRozco",
+   "title": "AI手持遊戲機造型工作流完整教學｜29/40外審重做×AI 3D混合",
+   "channel": "Osk | AI Product Styling",
+   "duration_seconds": 324,
+   "published_at": "2026-12-28T12:45:33Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/wBXffDRozco/mqdefault.jpg",
+   "view_count": 7,
+   "category": "自動化工作流",
+   "summary": "本影片完整公開手持遊戲機造型設計的 AI 工作流。涵蓋設計需求拆解、Gemini 與 Midjourney 出圖，並整合 ComfyUI TRELLIS.2 進行 AI 3D 混合參數控制實做。",
+   "tags": [
+    "ComfyUI",
+    "TRELLIS.2",
+    "Vizcom Pro",
+    "產品設計"
+   ],
+   "search_terms": [
+    "ComfyUI 3D",
+    "TRELLIS.2",
+    "Vizcom Pro",
+    "AI產品設計",
+    "工業設計工作流",
+    "Midjourney 3D"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "專家",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "xiOmsvs9x0Q",
+   "title": "AI 看照片做 3D 客廳！兩張照片、一把尺，用 Claude 就能做",
+   "channel": "Chen Payidh",
+   "duration_seconds": 564,
+   "published_at": "2026-12-28T12:24:50Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/xiOmsvs9x0Q/mqdefault.jpg",
+   "view_count": 119,
+   "category": "工具教學",
+   "summary": "本影片教學僅用兩張照片與現場量測尺寸，透過 Claude 生成可互動的 3D 客廳網頁。內含可直接套用的提示詞單子，並說明視角比對與家具尺寸推算的技巧。",
+   "tags": [
+    "Claude",
+    "3D網頁",
+    "提示詞模板",
+    "室內設計"
+   ],
+   "search_terms": [
+    "Claude 3D",
+    "照片轉3D",
+    "3D客廳",
+    "提示詞模板",
+    "室內配置3D",
+    "AI網頁生成"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "ueoNJS-dRhg",
+   "title": "AI 動畫製作全過程｜Kling 4.5 + Seedream 5.5 教學（附 Prompt）",
+   "channel": "LINSPIRATION",
+   "duration_seconds": 1389,
+   "published_at": "2026-12-28T10:03:44Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/ueoNJS-dRhg/mqdefault.jpg",
+   "view_count": 39031,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片公開使用 Kling 4.5 與 Seedream 5.5 製作 2D 打鬥動畫的全過程。涵蓋故事發想、角色分鏡、動作生成，並分享保持角色一致性與畫面張力的 Prompt 技巧。",
+   "tags": [
+    "Kling 4.5",
+    "Seedream 5.5",
+    "AI動畫",
+    "Prompt教學"
+   ],
+   "search_terms": [
+    "Kling 4.5",
+    "Seedream",
+    "AI 2D動畫",
+    "提示詞教學",
+    "打鬥動畫",
+    "分鏡製作"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "3TsOJLZI_NY",
+   "title": "AI都能做動畫了，我們還要學什麼？",
+   "channel": "黑露露手繪動畫教室",
+   "duration_seconds": 926,
+   "published_at": "2026-12-28T09:00:05Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/3TsOJLZI_NY/mqdefault.jpg",
+   "view_count": 682,
+   "category": "入門觀念",
+   "summary": "本影片探討 AI 動畫時代下傳統手繪觀念的核心價值。講師結合三次產業變革經驗，分析 AI 能夠代勞與無法取代的環節，說明構圖、張數律表及表演觀察的重要性。",
+   "tags": [
+    "入門觀念",
+    "AI動畫",
+    "手繪動畫",
+    "產業趨勢"
+   ],
+   "search_terms": [
+    "AI替代動畫",
+    "動畫基礎",
+    "AI創作思考",
+    "繪畫觀念",
+    "手繪與AI",
+    "動畫教學"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
    "region": "國內",
    "license": null,
    "security_score": null,
@@ -1696,6 +2407,39 @@
    "safety": null
   },
   {
+   "video_id": "q7DaNAx8Dkg",
+   "title": "英語教學短影音神隊友！3個AI半自動化搞定｜Muse＋Claude＋Grok bot",
+   "channel": "機車老酥",
+   "duration_seconds": 773,
+   "published_at": "2026-12-27T11:26:38Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/q7DaNAx8Dkg/mqdefault.jpg",
+   "view_count": 212,
+   "category": "自動化工作流",
+   "summary": "本影片分享如何組合 Muse、Claude 與 Grok bot 三款 AI 工具，建立半自動化的英語教學短影音製作流程。介紹內容選題、審稿與腳本產出的分工方法，協助創作者提升短影片產出效率。",
+   "tags": [
+    "短影音",
+    "Claude",
+    "Grok",
+    "Muse"
+   ],
+   "search_terms": [
+    "短影音AI",
+    "英語教學短影音",
+    "Claude",
+    "Grok bot",
+    "Muse",
+    "影片自動化",
+    "腳本生成"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "NLqjQvjwb9A",
    "title": "【全748集】2027年YouTube最全最細的AI Agent開發系統教程，手把手教你從0到1搭建企業級Agent，從入門到實戰全流程教學！全程乾貨！少走99%的彎路！",
    "channel": "大模型教程",
@@ -1723,6 +2467,38 @@
    "content_type": "video",
    "difficulty": "進階",
    "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "8JHEw0o1eyw",
+   "title": "用過就回不去！20 分鐘學完 Muse AI，榨乾 300 億免費算力！",
+   "channel": "漢克蔡 | Ai 集",
+   "duration_seconds": 1225,
+   "published_at": "2026-12-27T09:16:23Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/8JHEw0o1eyw/mqdefault.jpg",
+   "view_count": 19198,
+   "category": "工具教學",
+   "summary": "本影片為 Muse AI 的入門教學指南，示範如何在 20 分鐘內掌握 Muse AI 的核心功能與免費算力資源應用，幫助使用者了解 AI 工具的操作邏輯並應用於日常工作與企業流程自動化。",
+   "tags": [
+    "Muse AI",
+    "AI教學",
+    "工具教學",
+    "算力應用"
+   ],
+   "search_terms": [
+    "Muse AI",
+    "Muse AI教學",
+    "免費算力",
+    "AI工具教學",
+    "企業AI",
+    "工作流自動化"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
    "license": null,
    "security_score": null,
    "safety": null
@@ -1887,6 +2663,38 @@
    "safety": null
   },
   {
+   "video_id": "nXwLdnTPJNI",
+   "title": "Office AI 協作 - 亂七八糟的資料交給 ChatGPT：姓名、電話、地址一次整理乾淨 EP 02",
+   "channel": "Office 知識家",
+   "duration_seconds": 949,
+   "published_at": "2026-12-27T04:00:13Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/nXwLdnTPJNI/mqdefault.jpg",
+   "view_count": 264,
+   "category": "辦公應用",
+   "summary": "本影片全程實錄如何運用 ChatGPT 整理混亂的客戶名單資料。示範編造個資範例讓 AI 撰寫清洗公式、使用 UNIQUE 清單核對隱形錯誤，並建立一鍵更新的 Power Query 流程。",
+   "tags": [
+    "ChatGPT",
+    "Excel",
+    "Power Query",
+    "資料清理"
+   ],
+   "search_terms": [
+    "Excel AI",
+    "ChatGPT清理資料",
+    "Power Query",
+    "資料清洗",
+    "Excel公式",
+    "辦公自動化"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "tqC5HEP6_0k",
    "title": "Codex Astra 6.3 實作、剪輯、教學紀錄影片",
    "channel": "三師爸Sense Bar",
@@ -1910,6 +2718,39 @@
     "羽球分析",
     "馬拉松剪輯",
     "影片整理"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "U_VQdcxpI3A",
+   "title": "AI 裡的 JSON 檔怎麼用？4 招讓 AI 自動幹活！ #ai #json",
+   "channel": "AI工具箱× Java",
+   "duration_seconds": 230,
+   "published_at": "2026-12-27T01:57:28Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/U_VQdcxpI3A/mqdefault.jpg",
+   "view_count": 2,
+   "category": "程式開發",
+   "summary": "本影片解析 JSON 格式在 AI 自動化流程中的 4 大核心應用，包含結構化資料輸出、Function Calling 與 MCP 轉接設定檔，並介紹開發者常遇到的省錢技巧與防呆設定，協助將 AI 升級為自動化工具。",
+   "tags": [
+    "JSON",
+    "Function Calling",
+    "MCP",
+    "AI自動化"
+   ],
+   "search_terms": [
+    "JSON AI",
+    "Function Calling",
+    "MCP設定",
+    "結構化輸出",
+    "AI自動化",
+    "n8n",
+    "Make"
    ],
    "url": null,
    "content_type": "video",
@@ -2144,6 +2985,38 @@
    "safety": null
   },
   {
+   "video_id": "usWsIa3Ep-0",
+   "title": "小艾 AI 提示詞工具｜完整操作教學：10 萬款提示詞，一鍵複製到 Midjourney、ChatGPT、Gemini",
+   "channel": "李峻峰",
+   "duration_seconds": 2090,
+   "published_at": "2026-12-26T15:04:39Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/usWsIa3Ep-0/mqdefault.jpg",
+   "view_count": 108,
+   "category": "工具教學",
+   "summary": "本影片詳細示範「小艾 AI 提示詞工具」的完整操作流程，介紹如何搜尋配方庫、調整風格與長寬比、製作問候圖，以及一鍵將提示詞複製至 Midjourney、ChatGPT 或 Gemini 使用。",
+   "tags": [
+    "提示詞",
+    "Midjourney",
+    "ChatGPT",
+    "Gemini"
+   ],
+   "search_terms": [
+    "小艾AI",
+    "提示詞工具",
+    "Prompt工具",
+    "Midjourney提示詞",
+    "ChatGPT提示詞",
+    "AI繪圖提示詞"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "3m2vAJjlX34",
    "title": "AI动画电影制作教程｜ChatGPT + OpenArt 从零制作好莱坞级3D动画大片，AI生成图片、视频、电影分镜全流程教学",
    "channel": "littlefish小鱼儿AI技术学堂",
@@ -2273,6 +3146,134 @@
    "safety": null
   },
   {
+   "video_id": "-i9lhzrwlrM",
+   "title": "星课it-WorkBuddy零基础搭建实操教学 ，搭建AI自动化工作流wer-23 21.Workbuddy电脑自动化整理文件与批量处理文件",
+   "channel": "Jason Johnson",
+   "duration_seconds": 216,
+   "published_at": "2026-12-26T08:11:46Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/-i9lhzrwlrM/mqdefault.jpg",
+   "view_count": 0,
+   "category": "自動化工作流",
+   "summary": "本影片為 WorkBuddy 零基礎實操教學課程片段，示範如何運用 WorkBuddy 搭建 AI 自動化工作流，實現電腦檔案與文件的自動化整理與批量處理，提升個人檔案管理的效率。",
+   "tags": [
+    "WorkBuddy",
+    "自動化工作流",
+    "檔案整理",
+    "批量處理"
+   ],
+   "search_terms": [
+    "WorkBuddy",
+    "WorkBuddy教學",
+    "AI工作流",
+    "檔案自動化",
+    "批量整理文件",
+    "自動化整理"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "grnMeTC58KQ",
+   "title": "星课it-WorkBuddy零基础搭建实操教学 ，搭建AI自动化工作流fd-29 27.Workbuddy一键制作咖啡店点单系统",
+   "channel": "Karen Robinson",
+   "duration_seconds": 216,
+   "published_at": "2026-12-26T08:11:37Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/grnMeTC58KQ/mqdefault.jpg",
+   "view_count": 0,
+   "category": "程式開發",
+   "summary": "本影片介紹如何使用 WorkBuddy 搭建 AI 自動化應用，示範零基礎一鍵製作咖啡店點單系統的實作流程，引導觀眾掌握 AI 工作流開發與系統實作的基本步驟。",
+   "tags": [
+    "WorkBuddy",
+    "自動化工作流",
+    "點單系統",
+    "應用開發"
+   ],
+   "search_terms": [
+    "WorkBuddy",
+    "WorkBuddy教學",
+    "AI開發",
+    "點單系統",
+    "AI自動化",
+    "無程式碼開發"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "4ORRrKh6IPI",
+   "title": "星课it-WorkBuddy零基础搭建实操教学 ，搭建AI自动化工作流gfj-28 26.小红书图文笔记二创并自动发布(1).mp4 [59.0 MB]",
+   "channel": "Richard Nelson",
+   "duration_seconds": 186,
+   "published_at": "2026-12-26T07:32:34Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/4ORRrKh6IPI/mqdefault.jpg",
+   "view_count": 0,
+   "category": "自動化工作流",
+   "summary": "本影片教學運用 WorkBuddy 搭建 AI 自動化工作流，實作小紅書圖文筆記的內容二次創作與排程自動發布，幫助社群創作者實現內容量產與自動化營運。",
+   "tags": [
+    "WorkBuddy",
+    "小紅書",
+    "自動發布",
+    "二創"
+   ],
+   "search_terms": [
+    "WorkBuddy",
+    "小紅書自動化",
+    "圖文二創",
+    "自動發布",
+    "AI社群營運",
+    "工作流搭建"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "IMMnNyvUvZk",
+   "title": "星课it-WorkBuddy零基础搭建实操教学 ，搭建AI自动化工作流dsd-13 11.Workbuddy一键接入飞书(1).mp4 [14.9 MB]",
+   "channel": "Anthony Wilson",
+   "duration_seconds": 124,
+   "published_at": "2026-12-26T07:32:23Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/IMMnNyvUvZk/mqdefault.jpg",
+   "view_count": 0,
+   "category": "自動化工作流",
+   "summary": "本影片示範如何使用 WorkBuddy 快速對接飛書平台，透過零基礎的操作步驟搭建 AI 自動化工作流，實現飛書訊息與工作流程的智慧化整合應用。",
+   "tags": [
+    "WorkBuddy",
+    "飛書",
+    "自動化工作流",
+    "系統對接"
+   ],
+   "search_terms": [
+    "WorkBuddy",
+    "飛書AI",
+    "Feishu integration",
+    "自動化工作流",
+    "飛書對接",
+    "工作流自動化"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "L2urqXli_Oc",
    "title": "ZB 085 補救教學01 —— 草圖 AI 轉 3D、模型清理與高模細節雕刻",
    "channel": "Arion 3D",
@@ -2340,6 +3341,70 @@
    "safety": null
   },
   {
+   "video_id": "T9lyQLiZ1KA",
+   "title": "給我 20 分鐘，讓你的 Google Antigravity 效率翻 10 倍！新手必學 8 大使用技巧",
+   "channel": "Morning@AfterWork Startup",
+   "duration_seconds": 1246,
+   "published_at": "2026-12-26T04:08:42Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/T9lyQLiZ1KA/mqdefault.jpg",
+   "view_count": 12083,
+   "category": "工具教學",
+   "summary": "本影片分享 Google Antigravity AI Agent 的 8 大實戰技巧，講解如何利用該工具進行網頁設計、自動剪片、深度研究與簡報一鍵生成，協助新手快速提升 AI 工具的使用效率。",
+   "tags": [
+    "Google Antigravity",
+    "AI Agent",
+    "工具教學",
+    "效率提升"
+   ],
+   "search_terms": [
+    "Google Antigravity",
+    "Antigravity教學",
+    "AI Agent",
+    "網頁生成",
+    "自動剪片",
+    "簡報生成"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "deojtglTnSw",
+   "title": "OpenMontage 與 ffmpeg-skill 教學：0 元本機 AI 自動剪片、去靜音與調廣播音質",
+   "channel": "AI 條條通",
+   "duration_seconds": 324,
+   "published_at": "2026-12-26T03:52:38Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/deojtglTnSw/mqdefault.jpg",
+   "view_count": 70,
+   "category": "開源工具",
+   "summary": "本影片介紹 OpenMontage 與 ffmpeg-skill 兩大開源本機 AI 剪片工具，教學如何完全免費且免雲端帳號地自動刪除影片靜音與卡詞、裁切直式短影音、加字幕及統一音量響度。",
+   "tags": [
+    "OpenMontage",
+    "ffmpeg-skill",
+    "開源工具",
+    "AI剪片"
+   ],
+   "search_terms": [
+    "OpenMontage",
+    "ffmpeg-skill",
+    "本機AI剪片",
+    "自動去靜音",
+    "開源剪片",
+    "短影音自動化"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "iffr31n2C7U",
    "title": "AI 音效設計教學：一段無聲動畫，怎麼配上雨聲、按鍵聲和配樂？ElevenLabs × Earshot",
    "channel": "JayLinXR",
@@ -2368,6 +3433,69 @@
    "url": null,
    "content_type": "video",
    "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "PsGC6sUHKyk",
+   "title": "谷歌 Gemini 到底有多強？Gemini Anti-Gravity 完整部署教學",
+   "channel": "令狐AI複利實驗室",
+   "duration_seconds": 644,
+   "published_at": "2026-12-26T02:00:19Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/PsGC6sUHKyk/mqdefault.jpg",
+   "view_count": 36170,
+   "category": "工具教學",
+   "summary": "本影片為 Google Gemini Antigravity 的完整部署與操作教學，示範如何從零開始安裝與設定，利用多任務 Agent 團隊自動處理資料查詢、文案撰寫與網頁製作等複雜工作。",
+   "tags": [
+    "Gemini",
+    "Antigravity",
+    "部署教學",
+    "AI Agent"
+   ],
+   "search_terms": [
+    "Gemini Antigravity",
+    "Antigravity部署",
+    "Google Gemini",
+    "AI Agent教學",
+    "Gemini實作"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "Vu62pLAu0v4",
+   "title": "Gemini 只拿來聊天？Google AI Pro 全家桶 12 樣工具一次打開",
+   "channel": "J3M AI教學 | 提升工作效率",
+   "duration_seconds": 538,
+   "published_at": "2026-12-26T00:55:14Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/Vu62pLAu0v4/mqdefault.jpg",
+   "view_count": 47542,
+   "category": "辦公應用",
+   "summary": "本影片開箱介紹 Google AI Pro 全家桶的 12 樣工具，包含試算表互動儀表板、Gemini Notebook、Vids 與 Antigravity 等，說明各方案差異、抵免額領取方式與最佳入門功能。",
+   "tags": [
+    "Google AI Pro",
+    "Gemini",
+    "辦公工具",
+    "NotebookLM"
+   ],
+   "search_terms": [
+    "Google AI Pro",
+    "Gemini全家桶",
+    "Google Vids",
+    "Antigravity",
+    "NotebookLM",
+    "Google試算表AI"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
    "region": "國內",
    "license": null,
    "security_score": null,
@@ -2441,6 +3569,38 @@
    "safety": null
   },
   {
+   "video_id": "70dRoZt2cLw",
+   "title": "【保姆级教程】Codex 从 0 安装到实战全流程！非程序员必看（附 DeepSeek 接入 + 办公实测）",
+   "channel": "库库里克",
+   "duration_seconds": 321,
+   "published_at": "2026-12-25T11:44:31Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/70dRoZt2cLw/mqdefault.jpg",
+   "view_count": 105,
+   "category": "工具教學",
+   "summary": "本影片為非程式人員打造的 Codex 桌面端安裝與實戰教程，示範 Mac 與 Windows 下載避坑、透過 CC Switch 接入 DeepSeek API，以及自動進行 Excel 數據看板合併與發票整理的辦公應用。",
+   "tags": [
+    "Codex",
+    "DeepSeek",
+    "ChatGPT桌面端",
+    "辦公自動化"
+   ],
+   "search_terms": [
+    "Codex教學",
+    "DeepSeek API",
+    "ChatGPT桌面端",
+    "CC Switch",
+    "Excel看板",
+    "自動化剪輯"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國外",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "evdGO47CSq4",
    "title": "Opus 5.6 + Muse Video 2 教學：從註冊到拍出 AI 短片",
    "channel": "丹妮tech",
@@ -2463,6 +3623,38 @@
     "AI短片",
     "AI影片生成",
     "宣傳片製作"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "DaxqWIczNfY",
+   "title": "【AI教學】Muse Image 2 完整攻略：給我10分鐘，讓你完全搞懂 Meta AI 圖片生成模型 Muse Image 2 是什麼、怎麼用！五個提示詞寫法一次看！",
+   "channel": "科技兔",
+   "duration_seconds": 596,
+   "published_at": "2026-12-25T09:30:38Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/DaxqWIczNfY/mqdefault.jpg",
+   "view_count": 6517,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片介紹 Meta 的 AI 圖片生成模型 Muse Image 2，在 10 分鐘內解析其功能優勢，並示範五種實用提示詞撰寫技巧，幫助使用者快速學會如何控制生成的圖片風格與細節。",
+   "tags": [
+    "Muse Image 2",
+    "Meta AI",
+    "AI生圖",
+    "提示詞技巧"
+   ],
+   "search_terms": [
+    "Muse Image 2",
+    "Meta AI生圖",
+    "AI繪圖",
+    "提示詞寫法",
+    "AI圖片生成",
+    "科技兔"
    ],
    "url": null,
    "content_type": "video",
@@ -2739,6 +3931,38 @@
    "safety": null
   },
   {
+   "video_id": "xniHo_inJho",
+   "title": "[ 享玩AI ]只丟了一張人物照片，Google Flow 居然幫我做出這麼多創意圖片？Google Flow 社群小工具| 視覺海報、超現實藝術設計，再到復古像素風格與 Glitch 特效",
+   "channel": "享知Cultiwise",
+   "duration_seconds": 678,
+   "published_at": "2026-12-24T12:00:08Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/xniHo_inJho/mqdefault.jpg",
+   "view_count": 2773,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片介紹 Google Flow 社群小工具應用，示範如何僅上傳一張人物照片，透過 AI 生成電影設計感海報、年齡變化模擬、復古像素風格及 Glitch 特效等多元視覺創作。",
+   "tags": [
+    "Google Flow",
+    "AI繪圖",
+    "視覺設計",
+    "像素風格"
+   ],
+   "search_terms": [
+    "Google Flow",
+    "Google Flow教學",
+    "AI海報設計",
+    "照片變像素",
+    "AI繪圖小工具",
+    "Gemini生圖"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "Yd-22jXxi08",
    "title": "一條街的 76 年怎麼做？用 AI 重建台北中華路 1950–2026，8 步驟教學",
    "channel": "上班族零基礎學 AI",
@@ -2893,6 +4117,104 @@
    ],
    "url": null,
    "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "GeoL57RZTqo",
+   "title": "不會 3D 設計，也能叫 AI 做出實體？Claude 3D Builds 教學、3D 列印實測與四個坑｜AI 日報",
+   "channel": "Roy | 10X 一人 AI 團隊",
+   "duration_seconds": 311,
+   "published_at": "2026-12-24T01:36:20Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/GeoL57RZTqo/mqdefault.jpg",
+   "view_count": 0,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片介紹 Anthropic Claude 的 3D Builds 功能，教學如何透過自然語言生成 3D 模型檔案並進行 3D 列印實測。影片詳細解析上手五大步驟、一人公司的應用情境及常見避坑指南。",
+   "tags": [
+    "Claude",
+    "3D Builds",
+    "3D列印",
+    "AI建模"
+   ],
+   "search_terms": [
+    "Claude 3D",
+    "Claude 3D Builds",
+    "3D模型生成",
+    "3D列印",
+    "AI 3D",
+    "Anthropic",
+    "提示詞建模"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "art_26a478776d60",
+   "title": "ChatGPT停用GPT-5.6 Sol！OpenAI為何淘汰舊模型？舊對話怎麼接續、備份？",
+   "channel": "數位時代 Businessnext",
+   "duration_seconds": 0,
+   "published_at": "2026-12-24T00:00:00Z",
+   "thumbnail_url": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-65816c97831f11c3.jpg",
+   "view_count": 0,
+   "category": "工具教學",
+   "summary": "本篇文章解析 OpenAI 停用 GPT-5.6 Sol 模型的原因與影響，並提供完整的 ChatGPT 聊天紀錄備份與資料導出教學。內文詳細列出網頁版與行動裝置的匯出步驟，包含點選資料控制、收信解壓縮及透過 index.html 檔案瀏覽對話紀錄的方法，協助使用者順利保存歷史資料並過渡至新模型。",
+   "tags": [
+    "ChatGPT",
+    "OpenAI",
+    "資料備份",
+    "匯出對話"
+   ],
+   "search_terms": [
+    "ChatGPT備份",
+    "匯出聊天紀錄",
+    "GPT-5.6",
+    "OpenAI更新",
+    "對話備份",
+    "資料控制"
+   ],
+   "url": "https://www.bnext.com.tw/article/93636/chatgpt-gpt-5-6-sol-retirement-export-chat-history",
+   "content_type": "article",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "art_83ee1f5f0c1c",
+   "title": "Google公開年度AI技巧大全！找便宜機票、AI修圖、整理信件，70個實用功能一次看",
+   "channel": "數位時代 Businessnext",
+   "duration_seconds": 0,
+   "published_at": "2026-12-24T00:00:00Z",
+   "thumbnail_url": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/9kzc-1798060383.png?w=1200&output=webp",
+   "view_count": 0,
+   "category": "辦公應用",
+   "summary": "本篇文章彙整 Google 官方發布的 70 個實用 AI 技巧與中文提示詞範例，涵蓋辦公、學習、創作與生活等多種場景。內文說明如何使用 Gmail 搜尋信件、Google Meet 即時翻譯與自動記錄筆記，以及透過 Gemini Canvas 製作測驗與簡報，協助使用者善用 Google AI 工具大幅提升個人與團隊的工作及學習效率。",
+   "tags": [
+    "Google AI",
+    "Gemini",
+    "Gmail",
+    "辦公效率"
+   ],
+   "search_terms": [
+    "Google AI",
+    "Gemini教學",
+    "Gmail AI",
+    "Meet翻譯",
+    "Gemini Canvas",
+    "AI提示詞",
+    "辦公自動化"
+   ],
+   "url": "https://www.bnext.com.tw/article/93635/google-ai-tips-2026",
+   "content_type": "article",
    "difficulty": "入門",
    "region": "國內",
    "license": null,
@@ -3185,6 +4507,39 @@
    "safety": null
   },
   {
+   "video_id": "e4s_FyYcDmg",
+   "title": "Blender × Nano Banana 3 實戰工作流！灰模按 F12 直出 4K 渲染、無縫貼圖與 3D 列印全解析｜AI 教學系列 EP02",
+   "channel": "夾玩買食~生活日記",
+   "duration_seconds": 318,
+   "published_at": "2026-12-23T13:00:06Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/e4s_FyYcDmg/mqdefault.jpg",
+   "view_count": 2,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片為 Blender 與 Nano Banana 3 結合的 AI 工作流實戰教學。講解如何使用 2D 視覺引擎搭配開源插件，實現灰模 4K 直出渲染、無縫貼圖設置及多視角角色圖轉 3D 列印的操作流程。",
+   "tags": [
+    "Blender",
+    "Nano Banana 3",
+    "3D渲染",
+    "AI工作流"
+   ],
+   "search_terms": [
+    "Blender AI",
+    "Nano Banana",
+    "3D渲染",
+    "貼圖生成",
+    "3D列印",
+    "灰模渲染",
+    "AI繪圖"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "FaPzdyVxSTQ",
    "title": "AI Agent 是什麼？你只交代一次，它怎麼知道下一步該做什麼？",
    "channel": "追日Gucci-AI效率革命聯盟",
@@ -3395,6 +4750,38 @@
     "PTT自動監控",
     "AI排程抓取",
     "網頁監控AI"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "mCkUUzSCa7A",
+   "title": "這只手環切開後，裡面跟照片不一樣｜AI 3D 設計教學",
+   "channel": "每天一朝 AI",
+   "duration_seconds": 350,
+   "published_at": "2026-12-23T08:45:18Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/mCkUUzSCa7A/mqdefault.jpg",
+   "view_count": 30,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片教學如何運用 AI 從單張照片生成手環的 3D 模型，並示範使用 Build it 等工具進行模型的拆解、切片、測量與動態檢視，教導觀眾如何檢查模型內部的構造細節與製作可行性。",
+   "tags": [
+    "AI 3D",
+    "3D建模",
+    "Build it",
+    "產品設計"
+   ],
+   "search_terms": [
+    "AI 3D建模",
+    "照片變3D",
+    "手環設計",
+    "3D模型檢視",
+    "Build it",
+    "工業設計"
    ],
    "url": null,
    "content_type": "video",
@@ -3627,6 +5014,39 @@
    "safety": null
   },
   {
+   "video_id": "uY1avcihuwU",
+   "title": "旅行拍了一堆素材懶得剪？Gemini 4 Neon、Opus 5.6、Astra 6.3 哪個剪得最好？我最喜歡「它」！",
+   "channel": "Brayden Chen",
+   "duration_seconds": 622,
+   "published_at": "2026-12-23T02:45:13Z",
+   "thumbnail_url": "https://i.ytimg.com/vi/uY1avcihuwU/mqdefault.jpg",
+   "view_count": 3047,
+   "category": "AI 影像與影片生成",
+   "summary": "本影片實測並評測 Opus 5.6、Astra 6.3 與 Gemini 4 Neon 三大 AI 模型在影片剪輯與動畫製作上的表現。透過知識長片、旅遊 Vlog 及短影音等多種影片實測，比較不同模型的效果並分享選擇心法。",
+   "tags": [
+    "AI剪輯",
+    "Gemini",
+    "Opus",
+    "Astra"
+   ],
+   "search_terms": [
+    "AI剪片",
+    "影片剪輯",
+    "Gemini 4 Neon",
+    "Opus 5.6",
+    "Astra 6.3",
+    "短影音製作",
+    "Vlog剪輯"
+   ],
+   "url": null,
+   "content_type": "video",
+   "difficulty": "入門",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
    "video_id": "s0fy-wWwn_s",
    "title": "用 Suno＋Muse，四小時把一首歌拍成AI音樂微電影？",
    "channel": "茵茵AI教室",
@@ -3781,6 +5201,39 @@
     "影片製作"
    ],
    "url": "https://www.bnext.com.tw/article/93616/muse-video-2-chatgpt-claude-higgsfield-tutorial",
+   "content_type": "article",
+   "difficulty": "進階",
+   "region": "國內",
+   "license": null,
+   "security_score": null,
+   "safety": null
+  },
+  {
+   "video_id": "art_c29430a677cd",
+   "title": "不用從零開始做AI工具！Claude「探索」新功能，5步驟打造公司專用提問牆",
+   "channel": "數位時代 Businessnext",
+   "duration_seconds": 0,
+   "published_at": "2026-12-23T00:00:00Z",
+   "thumbnail_url": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-ac8b955f4b0bc76f.jpg?w=1200&output=webp",
+   "view_count": 0,
+   "category": "辦公應用",
+   "summary": "本篇文章介紹如何運用 Claude 的「探索（Explore）」功能與對話修改技巧，以 5 個步驟將公開的小工具改造成企業專屬的全員大會提問牆。內容詳細說明找尋範本、複製副本、下達繁體中文修改提示詞、測試投票與回覆功能，以及設定 Team 或 Enterprise 方案的使用權限與控管，協助企業快速導入實用會議工具。",
+   "tags": [
+    "Claude",
+    "Claude Explore",
+    "辦公工具",
+    "提問牆"
+   ],
+   "search_terms": [
+    "Claude教學",
+    "Claude探索",
+    "Claude Explore",
+    "提問牆",
+    "企業AI應用",
+    "會議工具",
+    "提示詞技巧"
+   ],
+   "url": "https://www.bnext.com.tw/article/93619/claude-explore-custom-ai-tools",
    "content_type": "article",
    "difficulty": "進階",
    "region": "國內",
